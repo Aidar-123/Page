@@ -1,0 +1,104 @@
+/* Общие стили */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #7e3bc5, #9936b2);
+  color: white;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* Хедер */
+.header {
+  padding: 20px 40px;
+}
+
+.logo img {
+  width: 200px;
+  margin-top: 20px;
+}
+
+/* Hero секция */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 40px;
+  gap: 50px;
+}
+
+/* Левая часть с наложением */
+.mockups {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+}
+
+.mockup-desktop {
+position: relative;
+  z-index: 2;
+}
+
+.mockup-mobile {
+  position: relative;
+  z-index: 1; /* снизу */
+  margin-top: -700px;
+}
+
+/* Правая часть */
+.hero-right {
+  max-width: 650px;
+  margin-top: -200px;
+}
+
+.hero-right h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero-right p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  color: #f1f1f1;
+}
+
+.btn {
+  display: inline-block;
+  background: white;
+  color: #592b89;
+  padding: 12px 40px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ddd;
+}
+
+.footer {
+  position: relative;
+}
+
+.footer .social {
+  position: absolute;
+  bottom: 50px;
+  right: 60px;
+  display: flex;
+  gap: 20px;
+}
+
+.footer .social li a {
+  font-size: 30px;
+  color: white;
+  
+}
+
+
